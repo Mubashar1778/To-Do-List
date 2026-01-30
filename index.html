@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+ <div class="main-container">
+  <div class="sec-container">
+    <h3 class="heading">Task List</h3>
+    <p id="head-bottom">A structured overview of your daily work items.</p>
+  </div>
+  <div class="input-task">
+    <input class="inpu" type="text" placeholder="Add new task.....">
+    <button class="butt">Add</button>
+  </div>
+  <div class="tasks-box">
+    <ul class="tasks"></ul>
+  </div>
+  <div class="footer">
+    <p class="foot-top">You have <span id="numb">0</span> tasks remaining.</p>
+    <button class="foot-butt">Clear all Tasks</button>
+
+  </div>
+ </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
